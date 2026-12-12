@@ -1,0 +1,81 @@
+source,original_label,count,unified
+egypli,Apple,519,Apple
+egypli,Berry,340,Berry
+egypli,Fig,508,Ficus carica
+egypli,Guava,520,Guava
+egypli,Orange,547,Orange
+egypli,Palm,468,Palm
+egypli,Persimmon,527,Diospyros kaki
+egypli,Tomato,159,Tomato
+imageclef,Acer campestre,75,Acer campestre
+imageclef,Acer monspessulanum,81,Acer monspessulanum
+imageclef,Acer negundo,43,Acer negundo
+imageclef,Acer opalus,27,Acer opalus
+imageclef,Acer platanoides,51,Acer platanoides
+imageclef,Acer pseudoplatanus,4,Acer pseudoplatanus
+imageclef,Aesculus hippocastanum,53,Aesculus hippocastanum
+imageclef,Ailanthus altissima,51,Ailanthus altissima
+imageclef,Albizia julibrissin,73,Albizia julibrissin
+imageclef,Alnus glutinosa,10,Alnus glutinosa
+imageclef,Arbutus unedo,78,Arbutus unedo
+imageclef,Betula pendula,76,Betula pendula
+imageclef,Broussonetia papyrifera,47,Broussonetia papyrifera
+imageclef,Carpinus betulus,47,Carpinus betulus
+imageclef,Castanea sativa,29,Castanea sativa
+imageclef,Celtis australis,103,Celtis australis
+imageclef,Cercis siliquastrum,92,Cercis siliquastrum
+imageclef,Cornus mas,35,Cornus mas
+imageclef,Corylus avellana,89,Corylus avellana
+imageclef,Cotinus coggygria,81,Cotinus coggygria
+imageclef,Crataegus azarolus,81,Crataegus azarolus
+imageclef,Crataegus monogyna,60,Crataegus monogyna
+imageclef,Diospyros kaki,73,Diospyros kaki
+imageclef,Eriobotrya japonica,48,Eriobotrya japonica
+imageclef,Fagus sylvatica,49,Fagus sylvatica
+imageclef,Ficus carica,59,Ficus carica
+imageclef,Fraxinus angustifolia,91,Fraxinus angustifolia
+imageclef,Fraxinus excelsior,9,Fraxinus excelsior
+imageclef,Fraxinus ornus,34,Fraxinus ornus
+imageclef,Ginkgo biloba,80,Ginkgo biloba
+imageclef,Gleditsia triacanthos,52,Gleditsia triacanthos
+imageclef,Ilex aquifolium,76,Ilex aquifolium
+imageclef,Juglans nigra,22,Juglans nigra
+imageclef,Juglans regia,32,Juglans regia
+imageclef,Laburnum anagyroides,30,Laburnum anagyroides
+imageclef,Laurus nobilis,54,Laurus nobilis
+imageclef,Ligustrum vulgare,27,Ligustrum vulgare
+imageclef,Magnolia grandiflora,68,Magnolia grandiflora
+imageclef,Malus sylvestris,17,Malus sylvestris
+imageclef,Melia azedarach,47,Melia azedarach
+imageclef,Nerium oleander,142,Nerium oleander
+imageclef,Olea europaea,148,Olea europaea
+imageclef,Paliurus spina-christi,66,Paliurus spina-christi
+imageclef,Phillyrea angustifolia,15,Phillyrea angustifolia
+imageclef,Pistacia lentiscus,73,Pistacia lentiscus
+imageclef,Pistacia terebinthus,82,Pistacia terebinthus
+imageclef,Pittosporum tobira,106,Pittosporum tobira
+imageclef,Platanus x hispanica,99,Platanus x hispanica
+imageclef,Prunus mahaleb,49,Prunus mahaleb
+imageclef,Prunus serotina,24,Prunus serotina
+imageclef,Prunus spinosa,16,Prunus spinosa
+imageclef,Punica granatum,74,Punica granatum
+imageclef,Quercus coccifera,39,Quercus coccifera
+imageclef,Quercus ilex,170,Quercus ilex
+imageclef,Quercus petraea,14,Quercus petraea
+imageclef,Quercus pubescens,55,Quercus pubescens
+imageclef,Rhamnus alaternus,56,Rhamnus alaternus
+imageclef,Rhamnus cathartica,27,Rhamnus cathartica
+imageclef,Rhus typhina,54,Rhus typhina
+imageclef,Robinia pseudoacacia,65,Robinia pseudoacacia
+imageclef,Salix caprea,26,Salix caprea
+imageclef,Sambucus nigra,36,Sambucus nigra
+imageclef,Sophora japonica,37,Sophora japonica
+imageclef,Sorbus aria,20,Sorbus aria
+imageclef,Sorbus domestica,21,Sorbus domestica
+imageclef,Sorbus torminalis,22,Sorbus torminalis
+imageclef,Syringa vulgaris,51,Syringa vulgaris
+imageclef,Tilia cordata,23,Tilia cordata
+imageclef,Viburnum lantana,17,Viburnum lantana
+imageclef,Viburnum tinus,89,Viburnum tinus
+imageclef,Vitex agnus-castus,102,Vitex agnus-castus
+imageclef,unknown,1440,unknown

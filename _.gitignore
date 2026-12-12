@@ -1,0 +1,5 @@
+data/
+data_organized/
+processed/
+__pycache__/
+metadata_raw.csv
