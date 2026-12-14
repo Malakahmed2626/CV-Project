@@ -1,4 +1,4 @@
-import cv2
+ import cv2
 import numpy as np
 DIRECTIONS = {(1, 0): 0, (1, -1): 1, (0, -1): 2, (-1, -1): 3, (-1, 0): 4, (-1, 1): 5, (0, 1): 6, (1, 1): 7}
 
@@ -37,8 +37,16 @@ def canny_edges(gray, low=30, high=90):
     return cv2.Canny(gray, low, high)
 
 
+def _prepare_mask(gray, mask):
+    if gray.ndim != 2:
+        raise ValueError('Input image must be grayscale')
+    if gray.shape != mask.shape:
+        raise ValueError('Image and mask dimensions must match')
+    return np.where(mask > 0, 255, 0).astype(np.uint8)
+
+
 def extract_edge_features(gray, mask, erosion_iterations=5):
-    mask = np.where(mask > 0, 255, 0).astype(np.uint8)
+    mask = _prepare_mask(gray, mask)
     features = {}
     for i, value in enumerate(direction_histogram(get_chain_code(mask))):
         features[f'chain_dir_{i}'] = float(value)
@@ -56,6 +64,7 @@ def extract_edge_features(gray, mask, erosion_iterations=5):
 
 
 def get_edge_images(gray, mask, erosion_iterations=5):
+    mask = _prepare_mask(gray, mask)
     inner = _inner_mask(mask, erosion_iterations)
     sobel = cv2.convertScaleAbs(sobel_edges(gray))
     canny = canny_edges(gray)
